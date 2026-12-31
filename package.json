@@ -1,0 +1,14 @@
+{
+  "name": "funngro-smart-website",
+  "version": "1.0.0",
+  "description": "Smart 2-page SEO-friendly Funngro website with interactive 3D animations (Teens & Companies).",
+  "main": "server.js",
+  "scripts": {
+    "build": "echo 'Static site ready — no build step required.'",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
